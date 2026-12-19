@@ -1,5 +1,5 @@
 # Datasets
-This folder contains a collection of 1300 hexahedral meshes that have been presented in 32 papers and made available by the respective authors. All the datasets are copyrighted by their authors. For any use different from displaying them inside HexaLab you should contact the authors.
+This folder contains a collection of 1331 hexahedral meshes that have been presented in 33 papers and made available by the respective authors. All the datasets are copyrighted by their authors. For any use different from displaying them inside HexaLab you should contact the authors.
 Current datasets come from the following papers:
 
 - [2011 - All-Hex Mesh Generation via Volumetric PolyCube Deformation](https://doi.org/10.1111/j.1467-8659.2011.02015.x)
@@ -33,6 +33,7 @@ Current datasets come from the following papers:
 - [2023 - Meso-Skeleton Guided Hexahedral Mesh Design](https://doi.org/10.1111/cgf.14932)
 - [2024 - Stress-Aligned Hexahedral Lattice Structures](https://doi.org/10.1111/cgf.15265)
 - [2024 - HybridOctree_Hex: Hybrid Octree-Based Adaptive All-Hexahedral Mesh Generation with Jacobian Control](https://doi.org/10.1016/j.jocs.2024.102278)
+- [2024 - Medial hex-meshing: high-quality all-hexahedral mesh generation based on medial mesh](https://doi.org/10.1007/s00366-023-01925-5)
 - [2026 - HexOpt: Efficient and Robust Hexahedral Mesh Optimization Using Rectified Hybrid Quadratic Jacobian and Geometry-Aware Mapping](https://doi.org/10.1016/j.cad.2026.104073)
 
 ## How to contribute
