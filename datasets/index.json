@@ -1762,6 +1762,51 @@
         ]
     }, {
         "paper": {
+            "title": "Medial hex-meshing: high-quality all-hexahedral mesh generation based on medial mesh",
+            "venue": "Engineering with Computers, Volume 40, Issue 4, pp. 2537-2557",
+            "authors": "Sheng Zhang, Gang Xu, Haiyan Wu, Renshu Gu, Long Qi, Yufei Pang",
+            "year": "2024",
+            "PDF": "",
+            "web": "https://github.com/Shane-Bambu/Medial-HexMeshing",
+            "DOI": "10.1007/s00366-023-01925-5"
+        },
+        "path": "2024 - Medial hex-meshing - high-quality all-hexahedral mesh generation based on medial mesh",
+        "label": "2024 - Medial hex-meshing: high-quality all-hexahedral mesh generation based on medial mesh",
+        "data": [
+            "Hilb64Thick.mesh",
+            "airplane1.mesh",
+            "airplane2.mesh",
+            "arc.mesh",
+            "armchair.mesh",
+            "beam.mesh",
+            "bird.mesh",
+            "bone.mesh",
+            "box.mesh",
+            "bucky60.mesh",
+            "cactus.mesh",
+            "camille_hand.mesh",
+            "chair.mesh",
+            "chair1.mesh",
+            "clef.mesh",
+            "cup.mesh",
+            "double_beam.mesh",
+            "dtorus.mesh",
+            "dualOcta.mesh",
+            "ellipe.mesh",
+            "fertility.mesh",
+            "genus3.mesh",
+            "glass1.mesh",
+            "glass2.mesh",
+            "hand.mesh",
+            "hand1.mesh",
+            "hanger.mesh",
+            "knob.mesh",
+            "p.mesh",
+            "rod.mesh",
+            "wrench.mesh"
+        ]
+    }, {
+        "paper": {
             "title": "HexOpt: Efficient and Robust Hexahedral Mesh Optimization Using Rectified Hybrid Quadratic Jacobian and Geometry-Aware Mapping",
             "venue": "Computer-Aided Design, Volume 196, 104073 (2026)",
             "authors": "Hua Tong, Yongjie Jessica Zhang",
